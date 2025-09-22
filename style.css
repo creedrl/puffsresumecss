@@ -1,0 +1,66 @@
+
+
+h1 {font-family: "Lavishly Yours", cursive;
+  	font-weight: 600;
+  	font-style: normal;
+  	font-size: 100px;
+  	text-align: center;}
+
+
+h1, h2 {color: #356b6f;}
+
+
+h2 {text-transform: uppercase;
+	letter-spacing: 5px;
+	font-size: 18px;
+	padding-top: 30px}
+
+
+h2, li, p {font-family: "Metamorphous", serif;
+  			   font-weight: 300;}
+
+
+li, p {color: #20321f;}
+
+
+a {color: #20321f;}
+a:hover {color: #356b6f;}
+
+
+body {background-color: #cededa;
+	  margin-left: 10%;
+	  margin-right: 10%;
+	  margin-top: 10%;
+	  margin-bottom: 10%;}
+
+
+ul {list-style-type: circle;
+	list-style-position: outside;}
+
+
+strong {font-weight: 700;}
+
+
+.image {text-align: center;}
+
+
+.contact {text-align: center;
+		  padding-top: 30px;}
+
+
+.box {
+  border: 50px solid transparent;
+  border-image: url("decoration.svg") 100 round;
+  padding: 70px;
+  margin-top: 5%;}
+
+
+
+
+
+
+
+
+
+
+
